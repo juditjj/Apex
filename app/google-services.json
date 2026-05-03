@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "927328626022",
+    "project_id": "apex-3414a",
+    "storage_bucket": "apex-3414a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:927328626022:android:f5c0290b0ded222e7614a7",
+        "android_client_info": {
+          "package_name": "com.example.apex"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "927328626022-un6jd8gj1t87ra225o7laaa118mqik99.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.apex",
+            "certificate_hash": "d807963bc67acf3ff2970dbc9ae7a336f93a3bde"
+          }
+        },
+        {
+          "client_id": "927328626022-skgf8sgc3misj4ol8v5jk5rjf7frr5jg.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAErNqzutZu2FLLCcwGLgk35zZsk-gRP5U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "927328626022-skgf8sgc3misj4ol8v5jk5rjf7frr5jg.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

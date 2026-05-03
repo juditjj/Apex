@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/main_gradient_bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:orientation="vertical"
+        android:padding="20dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/navOuterBox">
+
+        <LinearLayout
+            android:id="@+id/headerGroup"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="10dp">
+
+            <TextView
+                android:id="@+id/tvWelcome"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Welcome, Commander"
+                android:textColor="#FFFFFF"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="STATUS: ONLINE (GLOBAL NET)"
+                android:textColor="#FFFFFF"
+                android:alpha="0.8"
+                android:textSize="14sp"
+                android:layout_marginTop="4dp"/>
+        </LinearLayout>
+
+        <GridLayout
+            android:id="@+id/navigationGrid"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="12dp"
+            android:columnCount="2"
+            android:rowCount="2">
+
+            <LinearLayout
+                android:id="@+id/btnNavMap"
+                style="@style/GlassButtonStyle"
+                android:background="@drawable/glass_card"
+                android:layout_columnWeight="1"
+                android:layout_rowWeight="1">
+                <ImageView
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:src="@android:drawable/ic_dialog_map"
+                    app:tint="#B28DFF" />
+                <TextView
+                    style="@style/GlassTextStyle"
+                    android:textSize="12sp"
+                    android:text="LIVE MAP" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/btnNavChat"
+                style="@style/GlassButtonStyle"
+                android:background="@drawable/glass_card"
+                android:layout_columnWeight="1"
+                android:layout_rowWeight="1">
+                <ImageView
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:src="@android:drawable/ic_menu_agenda"
+                    app:tint="#B28DFF" />
+                <TextView
+                    style="@style/GlassTextStyle"
+                    android:textSize="12sp"
+                    android:text="CHAT ROOM" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/btnNavBulletin"
+                style="@style/GlassButtonStyle"
+                android:background="@drawable/glass_card"
+                android:layout_columnWeight="1"
+                android:layout_rowWeight="1">
+                <ImageView
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:src="@android:drawable/ic_menu_sort_by_size"
+                    app:tint="#B28DFF" />
+                <TextView
+                    style="@style/GlassTextStyle"
+                    android:textSize="12sp"
+                    android:text="BULLETIN" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/btnNavPrivate"
+                style="@style/GlassButtonStyle"
+                android:background="@drawable/glass_card"
+                android:layout_columnWeight="1"
+                android:layout_rowWeight="1">
+                <ImageView
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:src="@android:drawable/ic_lock_idle_lock"
+                    app:tint="#B28DFF" />
+                <TextView
+                    style="@style/GlassTextStyle"
+                    android:textSize="12sp"
+                    android:text="PRIVATE" />
+            </LinearLayout>
+        </GridLayout>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnSoS"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/glass_card"
+            android:backgroundTint="#CCFF0000"
+            android:text="SOS BROADCAST"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/navOuterBox"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        app:cardCornerRadius="0dp"
+        app:cardElevation="25dp"
+        app:cardBackgroundColor="#20000000"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/main_gradient_bg"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+            <FrameLayout
+                android:id="@+id/navHome"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1">
+                <View
+                    android:layout_width="60dp"
+                    android:layout_height="60dp"
+                    android:layout_gravity="center"
+                    android:background="@drawable/circle_active_bg" />
+                <ImageView
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/ic_home_hub"
+                    app:tint="#000000" />
+            </FrameLayout>
+
+            <FrameLayout
+                android:id="@+id/navSettings"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:foreground="?attr/selectableItemBackground">
+                <ImageView
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/ic_settings_gear"
+                    app:tint="#FFFFFF" />
+            </FrameLayout>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
